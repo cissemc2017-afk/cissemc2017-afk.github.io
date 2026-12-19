@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.cissemc2017_afk.macaisse",
+    "sha256_cert_fingerprints": ["31:37:E0:1D:70:34:65:33:94:D5:B6:20:8C:90:70:9C:E0:06:AB:45:B0:9D:9B:EB:1A:33:4D:E5:42:07:AD:AD"]
+  }
+}]
